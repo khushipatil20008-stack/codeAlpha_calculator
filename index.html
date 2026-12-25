@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeAlpha Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="calculator">
+    <div class="calc-header">
+      <span class="title">Pink Calc</span>
+      <div class="header-actions">
+        <button type="button" id="copyBtn" class="mini-btn" title="Copy result">Copy</button>
+        <button type="button" id="themeBtn" class="mini-btn" title="Toggle theme">Dark Berry</button>
+      </div>
+    </div>
+
+    <div id="historyBox" class="history-box" aria-label="Calculation history"></div>
+
+    <div class="screen-wrap">
+      <div id="exprPreview" class="expr-preview"></div>
+      <input type="text" id="display" class="display" value="0" readonly />
+    </div>
+
+    <div class="buttons">
+      <button class="btn fn" data-action="clear">C</button>
+      <button class="btn fn" data-action="delete">DEL</button>
+      <button class="btn fn" data-action="percent">%</button>
+      <button class="btn op" data-value="/">÷</button>
+
+      <button class="btn" data-value="7">7</button>
+      <button class="btn" data-value="8">8</button>
+      <button class="btn" data-value="9">9</button>
+      <button class="btn op" data-value="*">×</button>
+
+      <button class="btn" data-value="4">4</button>
+      <button class="btn" data-value="5">5</button>
+      <button class="btn" data-value="6">6</button>
+      <button class="btn op" data-value="-">−</button>
+
+      <button class="btn" data-value="1">1</button>
+      <button class="btn" data-value="2">2</button>
+      <button class="btn" data-value="3">3</button>
+      <button class="btn op" data-value="+">+</button>
+
+      <button class="btn fn" data-action="sign">±</button>
+      <button class="btn" data-value="0">0</button>
+      <button class="btn" data-value=".">.</button>
+      <button class="btn eq" data-action="calculate">=</button>
+    </div>
+
+    <div class="footer-bar">
+      <button type="button" id="clearHistoryBtn" class="link-btn">Clear History</button>
+      <span id="toast" class="toast"></span>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
